@@ -1,5 +1,5 @@
 import { Flex,  Button, Stack } from '@chakra-ui/react'
-import { Input } from '../components/form/input'
+import { Input } from '../components/form/Input'
 
 export default function Home() {
   return (
@@ -23,7 +23,7 @@ export default function Home() {
                 <Input type="email" name="email" label='E-mail' />
                 <Input type="password" name="password" label='Password' />    
               </Stack>
-              
+
               <Button type="submit" mt={6} colorScheme="pink" size='lg'>Entrar</Button>
           </Flex>
       </Flex>
