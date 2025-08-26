@@ -23,17 +23,19 @@ export async function getUsers(page: number): Promise<GetUsersResponse> {
   const totalCount = Number(headers['x-total-count'])
 
   const users = data.users.map(user => {
-    return {
-      id: user.id,
-      name: user.name,
-      email: user.email,
-      createdAt: new Date(user.createdAt).toLocaleDateString('pt-BR', {
-        day: '2-digit',
-        month: 'long',
-        year: 'numeric'
-      })
-    };
-  });
+  const date = user.createdAt ? new Date(user.createdAt) : new Date();
+  return {
+    id: user.id,
+    name: user.name,
+    email: user.email,
+    createdAt: date.toLocaleDateString('pt-BR', {
+      day: '2-digit',
+      month: 'long',
+      year: 'numeric'
+    })
+  };
+});
+
 
   return { 
     users,
