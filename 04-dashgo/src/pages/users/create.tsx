@@ -8,9 +8,9 @@ import { useMutation } from 'react-query'
 
 import { Header } from "../../components/Header";
 import { Sidebar } from "../../components/Sidebar";
-import { api } from "../../services/api";
-import { queryClient } from "../../services/queryClient";
 import { Input } from "../../components/form/Input";
+import { api } from "../../../services/api";
+import { queryClient } from "../../../services/queryClient";
 
 type CreateUserFormData = {
   name: string;
